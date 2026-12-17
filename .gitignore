@@ -41,6 +41,7 @@ ENV/
 Thumbs.db
 
 # Project data/output (generated files)
+/Consulta.xlsx
 data/raw/*.xlsx
 data/interim/*.xlsx
 data/processed/*.xlsx
